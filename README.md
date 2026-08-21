@@ -5,9 +5,7 @@ Modern responsive image gallery built with React and Tailwind CSS, featuring API
 # Demo
 
 
-https://github.com/user-attachments/assets/e4b9a6de-0c4b-4b45-8a62-01d6b37a1e4f
-
-
+https://github.com/user-attachments/assets/e01a5fa6-ce3d-40b5-964f-d746740a49dd
 
 
 When images not found:
