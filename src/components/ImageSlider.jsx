@@ -120,8 +120,15 @@ export default function ImageSlider({ url, limit = 5, page = 1 }) {
               <BsArrowLeft />
             </button>
 
-            <span className="min-w-16 text-center text-sm text-zinc-400">
-              Page <span className="text-white font-medium">{currentPage}</span>
+            <span className="flex items-center justify-center gap-1 text-sm text-zinc-400">
+              Page
+              <input
+                type="number"
+                min="1"
+                onChange={(e) => setCurrentPage(Number(e.target.value))}
+                value={currentPage}
+                className="w-8 appearance-none bg-transparent text-center text-white font-medium outline-none border-b border-white/20 focus:border-white"
+              />
             </span>
 
             <button

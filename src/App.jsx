@@ -7,7 +7,7 @@ export default function App() {
       <ImageSlider
         url={"https://picsum.photos/v2/list"}
         limit={"10"}
-        page={"3"}
+        page={"10"}
       />
     </div>
   );
